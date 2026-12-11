@@ -1,4 +1,6 @@
 # BTC Ledger bot: slow trend-following on BTC-quoted 15-minute candles.
+# Revised after local grading (2026-12-11): kept the slow EMA filter and
+# the 3% drawdown guard; no fast-momentum trades, which lost in backtest.
 #
 # Strategy (see STRATEGY.md for the full write-up):
 #   - Per asset, EMA-16 (4h) vs EMA-64 (16h) plus the 16-candle (4h) return.
